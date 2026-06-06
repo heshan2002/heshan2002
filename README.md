@@ -1,4 +1,4 @@
-````md
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Hi,%20I'm%20Heshan%20Sasiru&fontSize=40&fontAlignY=40&desc=IT%20Undergraduate%20%7C%20MERN%20Stack%20Developer%20%7C%20Data%20Analysis%20Enthusiast&descAlignY=60&animation=fadeIn" />
@@ -245,5 +245,5 @@ Data Analyst
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&section=footer" />
 
 </div>
-```
+
 
